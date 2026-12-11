@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Rutu ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #240046, #7209b7, #f72585);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 480px;
+    margin: auto;
+    padding: 35px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 35px;
+    color: #ffe0f0;
+    text-shadow: 0 0 15px #ff8ac5;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #ffe0f0;
+    margin-bottom: 25px;
+}
+
+.cake {
+    font-size: 100px;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+}
+
+button {
+    background: linear-gradient(135deg, #ff4d9d, #ff85b3);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 25px;
+    margin: 20px 5px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #ff4d9d66;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+.content {
+    display: none;
+    animation: show 1.2s ease;
+    margin-top: 25px;
+}
+
+.photo {
+    width: 100%;
+    max-width: 320px;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 22px;
+    border: 4px solid #ffe0f0;
+    box-shadow: 0 0 25px #ffb6dc77;
+    margin: 20px 0;
+}
+
+.memory {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 18px;
+    border: 4px solid #ffe0f0;
+    margin: 20px 0;
+    box-shadow: 0 0 25px #ffb6dc77;
+}
+
+h2 {
+    color: #ffe0f0;
+    font-size: 27px;
+    margin: 20px 0;
+}
+
+.letter {
+    background: #ffffff18;
+    border: 1px solid #ffffff55;
+    border-radius: 20px;
+    padding: 23px;
+    text-align: left;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.signature {
+    text-align: center;
+    color: #ffe0f0;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.heart, .balloon {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    z-index: 1;
+    animation: float 7s linear forwards;
+}
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    pointer-events: none;
+    z-index: 5;
+    animation: fall 4s linear forwards;
+}
+
+#finalMessage {
+    font-size: 19px;
+    color: #ffe0f0;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 400px) {
+    h1 { font-size: 29px; }
+    .photo { height: 340px; }
+    .letter { font-size: 14px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Happy Birthday Rutu! 🎂</h1>
+
+    <p class="subtitle">
+        To my sweetest little sister 💗
+    </p>
+
+    <div class="cake" onclick="openSurprise()">
+        🎂
+    </div>
+
+    <p id="hint">Tap the birthday cake for your surprise! 🎁</p>
+
+    <button onclick="openSurprise()">
+        Open Your Surprise 🎁
+    </button>
+
+    <div class="content" id="content">
+
+        <h2>My Little Princess 👑</h2>
+
+        <img src="rutu.jpg"
+             class="photo"
+             alt="Rutu childhood photo">
+
+        <h2>A Little Throwback! 🥹</h2>
+
+        <img src="memory.jpg"
+             class="memory"
+             alt="Our childhood school memory">
+
+        <h2>Dear Rutu, ❤️</h2>
+
+        <div class="letter">
+
+            Happy Birthday to my little sister! 🎂💗
+
+            <br><br>
+
+            From our childhood memories to all the beautiful moments we share, you will always hold a very special place in my heart.
+
+            <br><br>
+
+            We may fight, tease each other and sometimes annoy each other, but no matter what happens, I'll always be there for you.
+
+            <br><br>
+
+            Watching you grow up is one of the sweetest feelings. I wish you endless happiness, success, good health and everything your heart dreams of.
+
+            <br><br>
+
+            Never stop smiling, never stop dreaming and always keep being the amazing girl you are.
+
+            <br><br>
+
+            No matter how big you grow, you'll always be my little sister. 🥹❤️
+
+            <div class="signature">
+                Lots of Love,<br>
+                Your Brother ❤️🫂
+            </div>
+
+        </div>
+
+        <button onclick="finalSurprise()">
+            One Last Surprise 💝
+        </button>
+
+        <p id="finalMessage"></p>
+
+    </div>
+
+</div>
+
+<script>
+
+let opened = false;
+
+function openSurprise() {
+
+    document.getElementById("content").style.display = "block";
+
+    document.getElementById("hint").innerHTML =
+        "This little surprise is only for you! ❤️";
+
+    document.querySelector(".cake").innerHTML = "🎉";
+
+    if (!opened) {
+        opened = true;
+        createBalloons();
+        createConfetti();
+
+        setTimeout(() => {
+            document.getElementById("content").scrollIntoView({
+                behavior: "smooth"
+            });
+        }, 300);
+    }
+}
+
+function createBalloons() {
+
+    for (let i = 0; i < 20; i++) {
+
+        let balloon = document.createElement("div");
+
+        balloon.className = "balloon";
+        balloon.innerHTML = ["🎈", "💗", "🎀"][i % 3];
+
+        balloon.style.left = Math.random() * 100 + "vw";
+        balloon.style.animationDuration =
+            (4 + Math.random() * 5) + "s";
+
+        balloon.style.fontSize = "30px";
+
+        document.body.appendChild(balloon);
+
+        setTimeout(() => balloon.remove(), 9000);
+    }
+}
+
+function createConfetti() {
+
+    for (let i = 0; i < 90; i++) {
+
+        let piece = document.createElement("div");
+
+        piece.className = "confetti";
+        piece.innerHTML = ["✨", "🎊", "💖", "⭐"][i % 4];
+
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.animationDuration =
+            (2 + Math.random() * 4) + "s";
+
+        piece.style.fontSize = "20px";
+
+        document.body.appendChild(piece);
+
+        setTimeout(() => piece.remove(), 6000);
+    }
+}
+
+function finalSurprise() {
+
+    document.getElementById("finalMessage").innerHTML =
+        "You are not just my sister, you are one of my biggest blessings. Keep shining, little one! Happy Birthday once again, Rutu! ❤️🎂🫂";
+
+    createConfetti();
+    createBalloons();
+}
+
+</script>
+
+</body>
+</html>
